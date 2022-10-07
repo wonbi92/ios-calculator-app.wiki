@@ -29,6 +29,7 @@ merge: 메서드 혹은 타입 이름 from 사용자
   - 이후 다음 사람은 병합 작업을 위해서 개인 브랜치에 메인 브랜치를 merge 합니다.
 
 # 📝 일일 스크럼
+[일일 스크럼](https://github.com/wonbi92/ios-calculator-app/wiki/%F0%9F%93%9D-%EC%9D%BC%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 # 🚀 트러블 슈팅
 
